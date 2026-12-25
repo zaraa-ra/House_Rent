@@ -1,0 +1,12 @@
+{
+  "name": "houserent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "build": "npm run build --workspace client",
+    "test": "npm test --workspace server"
+  }
+}
